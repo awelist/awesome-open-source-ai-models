@@ -68,6 +68,7 @@ Execution engines, quantizers, and server infrastructure for hosting open-weight
 - [vLLM](https://github.com/vllm-project/vllm) — High-throughput and memory-efficient LLM serving engine featuring PagedAttention and dynamic batching.
 - [TGI (Text Generation Inference)](https://github.com/huggingface/text-generation-inference) — Hugging Face's production-ready engine for deploying popular open-source LLMs with Tensor Parallelism.
 - [SGLang](https://github.com/sgl-project/sglang) — Fast execution engine for complex LLM programs, multi-turn interactions, and structured JSON decoding.
+- [AX Engine SGLang](https://github.com/defai-digital/ax-engine-sglang) — CUDA add-on for SGLang that replays the accepted recurrent state after DFlash2 verification.
 
 ## Fine-Tuning & Evaluation Toolkits
 
