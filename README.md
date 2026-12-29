@@ -1,29 +1,27 @@
-# Awesome Open-Source AI Models [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists)
+# Awesome Open-Source AI Models
 
-[![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) 
-[![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) 
-[![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) 
-[![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) 
-[![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
-[![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) 
-[![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists)
+
+
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+
+## Table of Contents
+
+- [Large Language Models (LLMs) & MoE Architecture](#large-language-models-llms-moe-architecture)
+- [Reasoning & Agentic Coding Models](#reasoning-agentic-coding-models)
+- [Multimodal Vision & Audio Models](#multimodal-vision-audio-models)
+- [Inference Engines & Local Runtimes](#inference-engines-local-runtimes)
+  - [Local GPU & CPU Runtimes](#local-gpu-cpu-runtimes)
+  - [High-Throughput Server Engines](#high-throughput-server-engines)
+- [Fine-Tuning & Evaluation Toolkits](#fine-tuning-evaluation-toolkits)
+- [Related Awesome Lists](#related-awesome-lists)
+- [Contribute](#contribute)
+- [License](#license)
 
 > A curated list of resources for open-source AI models, open-weight foundational LLMs, Mixture-of-Experts (MoE) architectures, multimodal vision-language models, reasoning engines, and self-hosted inference runtimes.
 
 Open-source and open-weight artificial intelligence models provide researchers, developers, and enterprise architects with full transparency, self-hosting privacy, and fine-tuning control. By releasing model weights under permissive licenses, the global AI community enables local deployment across consumer GPUs, edge devices, and cloud clusters. This list is intended for machine learning engineers, AI researchers, LLM application developers, and cloud infrastructure leads.
 
 _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
-
-## Contents
-
-- [Large Language Models (LLMs) & MoE Architecture](#large-language-models-llms--moe-architecture)
-- [Reasoning & Agentic Coding Models](#reasoning--agentic-coding-models)
-- [Multimodal Vision & Audio Models](#multimodal-vision--audio-models)
-- [Inference Engines & Local Runtimes](#inference-engines--local-runtimes)
-  - [Local GPU & CPU Runtimes](#local-gpu--cpu-runtimes)
-  - [High-Throughput Server Engines](#high-throughput-server-engines)
-- [Fine-Tuning & Evaluation Toolkits](#fine-tuning--evaluation-toolkits)
-- [Related Awesome Lists](#related-awesome-lists)
 
 ## Large Language Models (LLMs) & MoE Architecture
 
@@ -93,4 +91,4 @@ Pull requests that do not adhere to the contribution guidelines may be closed.
 
 ## License
 
-[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
+[![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
