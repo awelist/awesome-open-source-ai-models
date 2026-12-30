@@ -2,13 +2,13 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of resources for open-source AI models, open-weight foundational LLMs, Mixture-of-Experts (MoE) architectures, multimodal vision-language models, reasoning engines, and self-hosted inference runtimes.
 
 Open-source and open-weight artificial intelligence models provide researchers, developers, and enterprise architects with full transparency, self-hosting privacy, and fine-tuning control. By releasing model weights under permissive licenses, the global AI community enables local deployment across consumer GPUs, edge devices, and cloud clusters. This list is intended for machine learning engineers, AI researchers, LLM application developers, and cloud infrastructure leads.
 
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Table of Contents
 
@@ -78,10 +78,10 @@ Frameworks for parameter-efficient fine-tuning (PEFT), model alignment, and syst
 
 ## Related Awesome Lists
 
-- [Awesome AI Hardware](https://github.com/brandonhimpfen/awesome-ai-hardware) — Accelerators, NPUs, TPUs, kernel optimization, and open-source EDA design toolchains.
-- [Awesome Open Source](https://github.com/brandonhimpfen/awesome-open-source) — Guidelines, licensing models, and project governance for open software repositories.
-- [Awesome Python](https://github.com/brandonhimpfen/awesome-python) — Data science libraries, machine learning frameworks, and scientific computing packages.
-- [Awesome Infrastructure Monitoring](https://github.com/brandonhimpfen/awesome-infrastructure-monitoring) — Telemetry collection engines, metrics pipelines, and GPU cluster monitoring tools.
+- [Awesome AI Hardware](https://github.com/awelist/awesome-ai-hardware) — Accelerators, NPUs, TPUs, kernel optimization, and open-source EDA design toolchains.
+- [Awesome Open Source](https://github.com/awelist/awesome-open-source) — Guidelines, licensing models, and project governance for open software repositories.
+- [Awesome Python](https://github.com/awelist/awesome-python) — Data science libraries, machine learning frameworks, and scientific computing packages.
+- [Awesome Infrastructure Monitoring](https://github.com/awelist/awesome-infrastructure-monitoring) — Telemetry collection engines, metrics pipelines, and GPU cluster monitoring tools.
 
 ## Contribute
 
